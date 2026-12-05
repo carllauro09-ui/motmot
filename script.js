@@ -7,7 +7,7 @@ const recipientName = "Love";
 
 const message = `Hi, love! Happy 2nd monthsary! ♡
 
-Today is December 2, and it's Sunday. I hope you have a good day when you wake up. I hope your day is full of happiness and blessings. It's also the first Sunday of the month, so simba ka, okay? <3
+Today is December 6, and it's Sunday. I hope you have a good day when you wake up. I hope your day is full of happiness and blessings. It's also the first Sunday of the month, so simba ka, okay? <3
 
 I hope you like what I prepared for you. I know it's not much, just a simple letter, but I made it with love. Kung pumaldo ako, I promise I'll give you the things you want and everything you deserve. For now, I hope you appreciate this little gift from me.
 
