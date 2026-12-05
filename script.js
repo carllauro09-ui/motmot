@@ -3,17 +3,23 @@
 // EDIT YOUR PERSONAL DETAILS HERE
 // ==================================
 
-const recipientName = "Princess";
+const recipientName = "Love";
 
 const message = `Hi, love! Happy 2nd monthsary! ♡
 
-Today is December 2, and its Sunday. I hope you have a great day when you open your eyes. I hope your day is filled with happiness and blessings. Its also the first Sunday of the month, so simba ka, okay? <3
+Today is December 2, and it's Sunday. I hope you have a good day when you wake up. I hope your day is full of happiness and blessings. It's also the first Sunday of the month, so simba ka, okay? <3
 
-I hope you can appreciate what I prepared for you. I know its nothing much, just a simple letter, but I made it with love. Kung pumaldo ako, I promise I'll give you the things you want and the things that make you happy. For now, I hope you appreciate this little something from me.
+I hope you like what I prepared for you. I know it's not much, just a simple letter, but I made it with love. Kung pumaldo ako, I promise I'll give you the things you want and everything you deserve. For now, I hope you appreciate this little gift from me.
 
-I know Im not the greatest boyfriend, and sometimes I dont know how to express my feelings properly. But please know that Im always trying my best to make you feel loved and appreciated. I may not have everything to give you right now, but I want to make more memories with you and give you more reasons to smile.
+I know I'm not the best boyfriend, and sometimes I don't know how to show my feelings. But I hope you know that I'm always trying my best to make you happy. I may not have much to give you right now, but when I become successful, I want to give you everything you deserve.
 
-Thank you for staying with me and for making these past two months special. Im happy that I get to experience these little moments with you.
+For now, I hope you support my dreams and goals. I'm at a point in my life where I'm trying to build my future. Sometimes I feel tired, lost, and confused. There are even times when I don't understand myself. When that happens, I hope you'll stay by my side and try to understand me.
+
+I hope you won't get tired of me, even on the days when I'm not at my best. I'm afraid that someday, when things between us are no longer as exciting as before, you might find someone else. I hope we continue to choose each other, even when things feel simple and ordinary. Please don't fall in love with someone else, love. I want it to be us.
+
+I know I still have a lot to learn as your boyfriend. I hope we can support each other, understand each other, and stay together through good and bad days. I want to see us reach our dreams and enjoy our success together.
+
+Thank you for staying with me and making these past two months special. I'm really happy to have you in my life. I may not have everything right now, but I'll keep doing my best for us.
 
 Happy 2nd monthsary again, my love. I love you always, pam.♡`;
 
