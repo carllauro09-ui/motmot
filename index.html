@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2nd motmot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Falling petals appear in the background -->
+  <div class="petal-container" id="petals"></div>
+
+  <main class="main-container">
+
+    <!-- Main landing screen -->
+    <section class="landing">
+
+      <div class="flower flower-one">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <i></i>
+      </div>
+
+      <div class="flower flower-two">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <i></i>
+      </div>
+
+      <div class="flower flower-three">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <i></i>
+      </div>
+
+      <p class="small-title"></p>
+
+      <h1 id="main-title">Happy 2nd Monthsary</h1>
+
+      <p class="subtitle">
+        Nothing special, just a letter.
+      </p>
+
+      <!-- Envelope button -->
+      <div class="envelope-area">
+        <button class="envelope" id="open-letter" aria-label="Open your letter">
+          <div class="envelope-back"></div>
+          <div class="envelope-paper"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+
+          <div class="envelope-flower">
+            <div class="mini-flower">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span>
+              <i></i>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <p class="instruction">A little letter is waiting for you. Tap the envelope.</p>
+
+      <p class="footer-text">I hope you can appreciate this.</p>
+
+    </section>
+
+    <!-- Letter overlay -->
+    <section class="letter-overlay" id="letter-overlay" aria-hidden="true">
+
+      <div class="letter-card">
+
+        <button class="close-button" id="close-letter" aria-label="Close letter">
+          ×
+        </button>
+
+        <div class="letter-flower">
+          <div class="mini-flower">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span>
+            <i></i>
+          </div>
+        </div>
+
+        <p class="letter-heading">A Letter for You</p>
+
+        <div class="letter-content">
+          <p id="typed-message"></p>
+          <p class="signature" id="signature"></p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
